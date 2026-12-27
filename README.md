@@ -1,4 +1,4 @@
-# SaaS Growth Analytics – Case Study
+# SaaS Growth Analytics – Business Intelligence & Growth Analysis
 
 ## Overview
 
